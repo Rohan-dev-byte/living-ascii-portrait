@@ -223,8 +223,8 @@
       this.zoomProgress = zp;
 
       // Target close-up framing: eyes, nose, smile, hand & curly hair
-      const desiredCloseHeight = SRC_H * 0.45;
-      const desiredCloseWidth  = SRC_W * 0.78;
+      const desiredCloseHeight = SRC_H * 0.62;
+      const desiredCloseWidth  = SRC_W * 0.48;
       const closeScale = Math.min(vh / desiredCloseHeight, vw / desiredCloseWidth);
       const targetScale = Math.max(this.baseScale * 1.48, Math.min(this.baseScale * 2.12, closeScale));
 
